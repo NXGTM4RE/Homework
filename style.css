@@ -1,0 +1,153 @@
+/* Основные стили для страницы */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+
+    /* Контейнер для центрирования контента */
+    .container {
+      width: 80%;
+      margin: auto;
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    /* Стили для хедера */
+    header {
+      background-color: #333;
+      color: white;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    header nav {
+      margin-top: 10px;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Стили для заголовков */
+    h2 {
+      color: #333;
+      text-align: center;
+    }
+
+    /* Стили для секции навыков */
+    .skills {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skills li {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 3px;
+      font-size: 16px;
+    }
+
+    /* Стили для формы */
+    .contact-form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      font-size: 16px;
+    }
+
+    .contact-form button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .contact-form button:hover {
+      background-color: #45a049;
+    }
+
+    /* Стили для сообщения об отправке формы */
+    .form-message {
+      display: none;
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 3px;
+      text-align: center;
+    }
+
+    .form-message.success {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    /* Стили для футера */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+      margin-top: 20px;
+    }
+
+    /* Адаптивность для маленьких экранов */
+    @media (max-width: 600px) {
+      .skills ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .container {
+        width: 90%;
+      }
+
+      header nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
